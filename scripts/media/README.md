@@ -1,0 +1,2 @@
+# Media pipeline
+No external footage has been acquired for this fictional demonstration. Add a reviewed source record to `media/licenses.json` before ingestion. The intended command flow is: inspect source → select approved segment → create low/medium/high frame variants → generate manifest → validate media and licensing. FFmpeg is required for production extraction but is not present in this environment.

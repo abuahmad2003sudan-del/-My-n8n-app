@@ -1,0 +1,18 @@
+{
+  "name": "noirea-island-residences",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NOIR\u00c9A \u2014 an original, fictional luxury waterfront digital property journey.",
+  "scripts": {
+    "dev": "python3 -m http.server 3000 --directory src/app",
+    "build": "node scripts/build.mjs",
+    "start": "python3 -m http.server 3000 --directory dist",
+    "test": "node --test tests/unit/*.test.mjs",
+    "validate:media": "node scripts/media/validate-media.mjs",
+    "validate:licenses": "node scripts/media/validate-license.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "type": "module"
+}
