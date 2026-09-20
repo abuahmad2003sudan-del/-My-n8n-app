@@ -1,0 +1,1 @@
+import { readFileSync } from 'node:fs'; const assets=JSON.parse(readFileSync('media/licenses.json')); for(const item of assets){if(item.commercialUseVerified===true&&!item.licenseUrl)throw new Error(`${item.id} has no verification URL`)} console.log('Licensing register has no unsupported verified claims.');
